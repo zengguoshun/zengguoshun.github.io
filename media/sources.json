@@ -1,0 +1,69 @@
+{
+  "$comment": "官方图/徽标图镜像署源台账（T3 第七节口径 A）：每张镜像进 public/media/ 的官方公开页素材，登记来源页 URL、署名（credit）、抓取日期。M3 灌注时逐图登记；条目内仍保留来源链接。",
+  "assets": [
+    {
+      "local": "/media/s31-wifi-socket/csm_2017_PD_RD_64bfbb2f6d.png",
+      "original_url": "https://www.red-dot.org/fileadmin/_processed_/1/6/csm_2017_PD_RD_64bfbb2f6d.png",
+      "source_page": "https://www.red-dot.org/project/s31-wi-fi-socket-10845-10845",
+      "credit": "Red Dot 官方徽标图（2017 Product Design，red-dot.org）",
+      "bytes": 0,
+      "note": "重跑沿用已下载文件"
+    },
+    {
+      "local": "/media/s31-wifi-socket/csm_26-03970-2017-3_7bff72c3d1.jpg",
+      "original_url": "https://www.red-dot.org/fileadmin/_processed_/e/e/csm_26-03970-2017-3_7bff72c3d1.jpg",
+      "source_page": "https://www.red-dot.org/project/s31-wi-fi-socket-10845-10845",
+      "credit": "Red Dot 官方作品页展示图（red-dot.org）",
+      "bytes": 0,
+      "note": "重跑沿用已下载文件"
+    },
+    {
+      "local": "/media/geekrav/csm_2018_PD_RD_c5394197cf.png",
+      "original_url": "https://www.red-dot.org/fileadmin/_processed_/a/9/csm_2018_PD_RD_c5394197cf.png",
+      "source_page": "https://www.red-dot.org/project/geekrav-23508-23507",
+      "credit": "Red Dot 官方徽标图（2018 Product Design，red-dot.org）",
+      "bytes": 0,
+      "note": "重跑沿用已下载文件"
+    },
+    {
+      "local": "/media/geekrav/csm_26-04446-2018-3_b139ad88c3.jpg",
+      "original_url": "https://www.red-dot.org/fileadmin/_processed_/a/a/csm_26-04446-2018-3_b139ad88c3.jpg",
+      "source_page": "https://www.red-dot.org/project/geekrav-23508-23507",
+      "credit": "Red Dot 官方作品页展示图（red-dot.org）",
+      "bytes": 0,
+      "note": "重跑沿用已下载文件"
+    },
+    {
+      "local": "/media/mixpad/csm_2018_CD_RD_3b081628fc.png",
+      "original_url": "https://www.red-dot.org/fileadmin/_processed_/c/6/csm_2018_CD_RD_3b081628fc.png",
+      "source_page": "https://www.red-dot.org/project/mixpad-25940",
+      "credit": "Red Dot 官方徽标图（2018 Brands & Communication Design，red-dot.org）",
+      "bytes": 0,
+      "note": "重跑沿用已下载文件"
+    },
+    {
+      "local": "/media/mixpad/csm_2018_PD_RD_c5394197cf.png",
+      "original_url": "https://www.red-dot.org/fileadmin/_processed_/a/9/csm_2018_PD_RD_c5394197cf.png",
+      "source_page": "https://www.red-dot.org/project/mixpad-23509",
+      "credit": "Red Dot 官方徽标图（2018 Product Design，red-dot.org）",
+      "bytes": 0,
+      "note": "重跑沿用已下载文件"
+    },
+    {
+      "local": "/media/mixpad/26-04462-2018PD-1.jpg",
+      "original_url": "https://www.red-dot.org/fileadmin/user_upload/projects_pim/2018/PD/26-04462-2018PD-1.jpg",
+      "source_page": "https://www.red-dot.org/project/mixpad-23509",
+      "credit": "Red Dot 官方作品页展示图（red-dot.org，Product Design 条目）",
+      "bytes": 0,
+      "note": "重跑沿用已下载文件"
+    },
+    {
+      "local": "/media/mixpad/csm_15-02865-2018-4_1d694676b4.jpg",
+      "original_url": "https://www.red-dot.org/fileadmin/_processed_/6/f/csm_15-02865-2018-4_1d694676b4.jpg",
+      "source_page": "https://www.red-dot.org/project/mixpad-25940",
+      "credit": "Red Dot 官方作品页展示图（red-dot.org，Brands & Communication Design 条目）",
+      "bytes": 0,
+      "note": "重跑沿用已下载文件"
+    }
+  ]
+}

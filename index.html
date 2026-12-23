@@ -1,162 +1,53 @@
-<!DOCTYPE HTML>
-<!--
-	Strata by HTML5 UP
-	html5up.net | @ajlkn
-	Free for personal and commercial use under the CCA 3.0 license (html5up.net/license)
--->
-<html>
-	<head>
-		<title>个人作品集 · 工业设计 / 品牌设计</title>
-		<meta charset="utf-8" />
-		<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
-		<link rel="stylesheet" href="assets/css/main.css" />
-	</head>
-	<body class="is-preload">
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="曾国顺（Zeng Guoshun）个人作品集：获奖作品时间线，作品介绍采用奖项官方描述。"
+    />
+    <title>曾国顺 Zeng Guoshun · 作品集</title>
+    <script type="module" crossorigin src="/assets/index-DRosJGIc.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-DvqK8VIl.css">
+  </head>
+  <body>
+    <a class="skip-link" href="#timeline">跳到作品时间线</a>
 
-		<!-- Header -->
-			<header id="header">
-				<div class="inner">
-					<a href="#" class="image avatar"><img src="images/avatar.jpg" alt="头像占位图" /></a>
-					<h1><strong>我是 [姓名 / 昵称待定]</strong>，一名工业设计师、品牌设计师。<br />
-					这里是我的作品与思考记录。</h1>
-				</div>
-			</header>
+    <!-- 顶栏（内容由 render 填充） -->
+    <header class="topbar" id="topbar">
+      <div class="container topbar__inner" id="topbar-inner"></div>
+    </header>
 
-		<!-- Main -->
-			<div id="main">
+    <main id="top">
+      <!-- Hero -->
+      <section class="hero" id="hero">
+        <div class="container" id="hero-inner"></div>
+      </section>
 
-				<!-- One -->
-					<section id="one">
-						<header class="major">
-							<h2>用设计连接产品与品牌<br />
-							让想法变成看得见的体验。</h2>
-						</header>
-						<p>【一句话简介占位：待填写，例如「专注产品外观与品牌视觉系统设计，擅长从概念到落地的完整设计流程。」】</p>
-						<p>【个人简介占位：待填写。可介绍教育背景、从业经历、擅长领域（如产品外观设计、结构与 CMF、品牌视觉系统、包装设计等）、合作过的客户或行业。】</p>
-						<ul class="actions">
-							<li><a href="#two" class="button">查看作品</a></li>
-						</ul>
-					</section>
+      <!-- 概览：作品总数 / 奖项分布 -->
+      <section class="overview" id="overview" aria-label="概览">
+        <div class="container" id="overview-inner"></div>
+      </section>
 
-				<!-- Two -->
-					<section id="two">
-						<h2>作品案例</h2>
-						<div class="row">
-							<article class="col-6 col-12-xsmall work-item">
-								<a href="images/fulls/01.jpg" class="image fit thumb"><img src="images/thumbs/01.jpg" alt="作品占位图 01" /></a>
-								<h3>作品占位 01 · 产品外观设计</h3>
-								<p>【项目名称与简述待替换。示例：某消费电子产品外观与 CMF 设计，从概念草图到量产落地。】</p>
-							</article>
-							<article class="col-6 col-12-xsmall work-item">
-								<a href="images/fulls/02.jpg" class="image fit thumb"><img src="images/thumbs/02.jpg" alt="作品占位图 02" /></a>
-								<h3>作品占位 02 · 品牌视觉系统</h3>
-								<p>【项目名称与简述待替换。示例：为某品牌建立完整视觉识别系统，含标志、字体与应用规范。】</p>
-							</article>
-							<article class="col-6 col-12-xsmall work-item">
-								<a href="images/fulls/03.jpg" class="image fit thumb"><img src="images/thumbs/03.jpg" alt="作品占位图 03" /></a>
-								<h3>作品占位 03 · 包装设计</h3>
-								<p>【项目名称与简述待替换。示例：系列包装的结构与视觉设计，兼顾货架表现与开箱体验。】</p>
-							</article>
-							<article class="col-6 col-12-xsmall work-item">
-								<a href="images/fulls/04.jpg" class="image fit thumb"><img src="images/thumbs/04.jpg" alt="作品占位图 04" /></a>
-								<h3>作品占位 04 · 家具 / 产品设计</h3>
-								<p>【项目名称与简述待替换。示例：座椅 / 家具类产品的造型与人机工学设计。】</p>
-							</article>
-							<article class="col-6 col-12-xsmall work-item">
-								<a href="images/fulls/05.jpg" class="image fit thumb"><img src="images/thumbs/05.jpg" alt="作品占位图 05" /></a>
-								<h3>作品占位 05 · 展陈 / 空间设计</h3>
-								<p>【项目名称与简述待替换。示例：展览或快闪空间的视觉与动线设计。】</p>
-							</article>
-							<article class="col-6 col-12-xsmall work-item">
-								<a href="images/fulls/06.jpg" class="image fit thumb"><img src="images/thumbs/06.jpg" alt="作品占位图 06" /></a>
-								<h3>作品占位 06 · Logo 与字体设计</h3>
-								<p>【项目名称与简述待替换。示例：标志与字体定制设计。】</p>
-							</article>
-						</div>
-					</section>
+      <!-- 筛选条（sticky） -->
+      <div class="filterbar-wrap" id="filterbar-wrap">
+        <div class="container filterbar" id="filterbar"></div>
+      </div>
 
-				<!-- Articles -->
-					<section id="articles">
-						<h2>文章</h2>
-						<p>【文章区占位：记录设计思考、项目复盘与行业观察。以下为示例文章，正式内容待替换。】</p>
-						<div class="row">
-							<div class="col-6 col-12-xsmall">
-								<h3><a href="post-2026-12-13-example.html">示例文章 01：从草图到量产的设计流程（占位标题）</a></h3>
-								<p><em>2026-12-13</em> ·【摘要占位：一两句话介绍文章内容，待替换。】</p>
-							</div>
-							<div class="col-6 col-12-xsmall">
-								<h3><a href="post-2026-11-20-example.html">示例文章 02：品牌视觉系统设计笔记（占位标题）</a></h3>
-								<p><em>2026-11-20</em> ·【摘要占位：一两句话介绍文章内容，待替换。】</p>
-							</div>
-						</div>
-						<ul class="actions">
-							<li><a href="blog.html" class="button">查看全部文章</a></li>
-						</ul>
-					</section>
+      <!-- 时间线（唯一主视图，年份正序） -->
+      <section class="timeline-section" id="timeline" aria-label="获奖作品时间线">
+        <div class="container" id="timeline-inner"></div>
+      </section>
+    </main>
 
-				<!-- Three -->
-					<section id="three">
-						<h2>联系方式</h2>
-						<p>【联系方式占位：欢迎就设计合作、项目咨询与我联系。以下信息待填写后替换。】</p>
-						<div class="row">
-							<div class="col-8 col-12-small">
-								<form method="post" action="#">
-									<div class="row gtr-uniform gtr-50">
-										<div class="col-6 col-12-xsmall"><input type="text" name="name" id="name" placeholder="姓名" /></div>
-										<div class="col-6 col-12-xsmall"><input type="email" name="email" id="email" placeholder="邮箱" /></div>
-										<div class="col-12"><textarea name="message" id="message" placeholder="留言内容" rows="4"></textarea></div>
-									</div>
-								</form>
-								<ul class="actions">
-									<li><input type="submit" value="发送留言" /></li>
-								</ul>
-								<p style="font-size: 0.8em; opacity: 0.7;">（占位说明：留言表单尚未接入后端 / 邮件服务，当前仅作展示；正式上线前可接入表单服务或改为直接发邮件。）</p>
-							</div>
-							<div class="col-4 col-12-small">
-								<ul class="labeled-icons">
-									<li>
-										<h3 class="icon solid fa-envelope"><span class="label">Email</span></h3>
-										[邮箱地址待填写]
-									</li>
-									<li>
-										<h3 class="icon solid fa-mobile-alt"><span class="label">Phone</span></h3>
-										[电话 / 微信待填写]
-									</li>
-									<li>
-										<h3 class="icon solid fa-home"><span class="label">Location</span></h3>
-										[所在城市待填写]
-									</li>
-								</ul>
-							</div>
-						</div>
-					</section>
+    <!-- 页脚：关于/联系方式占位＋来源声明 -->
+    <footer class="footer" id="footer">
+      <div class="container" id="footer-inner"></div>
+    </footer>
 
-			</div>
+    <!-- 移动端筛选底部抽屉 -->
+    <div class="drawer" id="filter-drawer" role="dialog" aria-modal="true" aria-label="筛选" hidden></div>
 
-		<!-- Footer -->
-			<footer id="footer">
-				<div class="inner">
-					<ul class="icons">
-						<li><a href="#" class="icon brands fa-twitter"><span class="label">Twitter</span></a></li>
-						<li><a href="#" class="icon brands fa-github"><span class="label">Github</span></a></li>
-						<li><a href="#" class="icon brands fa-dribbble"><span class="label">Dribbble</span></a></li>
-						<li><a href="#" class="icon solid fa-envelope"><span class="label">Email</span></a></li>
-					</ul>
-					<ul class="copyright">
-						<li>&copy; 2026 [姓名待定]</li>
-						<li>Design: <a href="https://html5up.net">HTML5 UP</a>（<a href="https://html5up.net/license">CC BY 3.0</a>）</li>
-						<li>示例图片：<a href="https://unsplash.com">Unsplash</a></li>
-					</ul>
-				</div>
-			</footer>
-
-		<!-- Scripts -->
-			<script src="assets/js/jquery.min.js"></script>
-			<script src="assets/js/jquery.poptrox.min.js"></script>
-			<script src="assets/js/browser.min.js"></script>
-			<script src="assets/js/breakpoints.min.js"></script>
-			<script src="assets/js/util.js"></script>
-			<script src="assets/js/main.js"></script>
-
-	</body>
+  </body>
 </html>
